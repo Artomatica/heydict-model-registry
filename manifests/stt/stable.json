@@ -53,6 +53,7 @@
       "filename": "moonshine-tiny-en-voice.tar.gz",
       "description": "Published model artifact: moonshine-tiny-en-voice.tar.gz",
       "status": "active",
+      "visibility": "unpublished",
       "moonshine_model_type": "tiny"
     },
     {
@@ -67,6 +68,7 @@
       "filename": "moonshine-base-en-voice.tar.gz",
       "description": "Published model artifact: moonshine-base-en-voice.tar.gz",
       "status": "active",
+      "visibility": "unpublished",
       "moonshine_model_type": "base"
     }
   ]
